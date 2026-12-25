@@ -60,16 +60,19 @@ The report's boundary-layer fits change regime at 5° and 12.5°. In attached fl
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    A[UCI download<br/>SHA-256 check] --> B[1,503 bands<br/>106 spectra]
-    B --> C[Features<br/>raw columns<br/>St / St_peak, Re, M]
-    C --> D[Models<br/>mean, linear,<br/>gradient boosting]
-    B --> E[NASA model<br/>no fitting]
-    D --> F{Validation}
+    A["UCI download<br/>SHA-256 check"] --> B["1,503 bands<br/>106 spectra"]
+    B --> C["Features<br/>raw columns,<br/>St / St_peak, Re, M"]
+    C --> D["Models<br/>mean, linear,<br/>gradient boosting"]
+    B --> E["NASA model<br/>no fitting"]
+    D --> F{{"Validation"}}
     E --> F
-    F --> G[random rows]
-    F --> H[unseen spectra]
-    F --> I[unseen airfoil size]
+    F --> G["random rows"]
+    F --> H["unseen spectra"]
+    F --> I["unseen airfoil<br/>size"]
+    G & H & I ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | | |
