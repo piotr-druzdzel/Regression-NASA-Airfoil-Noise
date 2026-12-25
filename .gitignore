@@ -1,1 +1,21 @@
-Dark theme plotting fix
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# The data are downloaded from the UCI repository on the first run
+data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

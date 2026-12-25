@@ -1,0 +1,239 @@
+{
+  "data": {
+    "rows": 1503,
+    "configurations": 106,
+    "chord_angle_pairs": 33,
+    "chords": 6,
+    "velocities": 4,
+    "bands": 21,
+    "bands_per_spectrum_min": 8,
+    "bands_per_spectrum_max": 19,
+    "thickness_max_relative_difference": 4.346523690301751e-06
+  },
+  "strouhal_collapse": {
+    "spectra": 24,
+    "peak_frequency_min_hz": 800,
+    "peak_frequency_max_hz": 8000,
+    "variance_explained_by_frequency": 0.24694768527659083,
+    "variance_explained_by_position": 0.7255899464154645
+  },
+  "share_of_test_rows_with_their_spectrum_in_training": {
+    "Random rows": 1.0,
+    "Unseen configurations": 0.0,
+    "Unseen airfoil size": 0.0
+  },
+  "scores": {
+    "Mean of the training data": {
+      "Random rows": {
+        "rmse_mean": 6.8966719432695704,
+        "rmse_std": 0.19588663024491504,
+        "r2_mean": -0.002420550664451211,
+        "r2_std": 0.004923926327939759,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 6.906105911604859,
+        "rmse_std": 0.37960513974942695,
+        "r2_mean": -0.015706803283382243,
+        "r2_std": 0.02608261796028078,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 6.953394562443781,
+        "rmse_std": 0.6825989520403714,
+        "r2_mean": -0.12125851498257727,
+        "r2_std": 0.10433087770929488,
+        "folds": 6
+      }
+    },
+    "Linear regression, raw columns": {
+      "Random rows": {
+        "rmse_mean": 4.819198717294205,
+        "rmse_std": 0.21307599591215526,
+        "r2_mean": 0.5096032905326415,
+        "r2_std": 0.03929482237197592,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 4.872924389218892,
+        "rmse_std": 0.4949550914413783,
+        "r2_mean": 0.48928434253489245,
+        "r2_std": 0.09769750747922169,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 4.880686012271744,
+        "rmse_std": 1.6142693527120855,
+        "r2_mean": 0.3890911635121748,
+        "r2_std": 0.47497092934439833,
+        "folds": 6
+      }
+    },
+    "Linear regression, physics features": {
+      "Random rows": {
+        "rmse_mean": 3.215052931485169,
+        "rmse_std": 0.1562047983461172,
+        "r2_mean": 0.7817523411283932,
+        "r2_std": 0.01829497228340152,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 3.3012652934118996,
+        "rmse_std": 0.37600481075620157,
+        "r2_mean": 0.7666095063689202,
+        "r2_std": 0.040266323324352093,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 3.4192754620363246,
+        "rmse_std": 0.8904067215197565,
+        "r2_mean": 0.7076178757678656,
+        "r2_std": 0.17902437373356578,
+        "folds": 6
+      }
+    },
+    "Gradient boosting, raw columns": {
+      "Random rows": {
+        "rmse_mean": 1.8593156636972463,
+        "rmse_std": 0.14001900110118862,
+        "r2_mean": 0.9265953406006316,
+        "r2_std": 0.012012618475579884,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 2.5498842582553403,
+        "rmse_std": 0.39577364871642773,
+        "r2_mean": 0.859053684120531,
+        "r2_std": 0.04092875646619985,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 3.861705931366432,
+        "rmse_std": 1.2907765358926542,
+        "r2_mean": 0.6160351733786904,
+        "r2_std": 0.26247840295422853,
+        "folds": 6
+      }
+    },
+    "Gradient boosting, + spectral position": {
+      "Random rows": {
+        "rmse_mean": 1.6150566407648788,
+        "rmse_std": 0.13387949289937778,
+        "r2_mean": 0.9446258458801061,
+        "r2_std": 0.00929291888050301,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 2.1264612386683397,
+        "rmse_std": 0.2951930026644375,
+        "r2_mean": 0.9023297906140959,
+        "r2_std": 0.02422270343715626,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 3.217226996343585,
+        "rmse_std": 1.0287291450545861,
+        "r2_mean": 0.7373533065534401,
+        "r2_std": 0.16993618177578168,
+        "folds": 6
+      }
+    },
+    "NASA model (1989)": {
+      "Random rows": {
+        "rmse_mean": 5.118504969574877,
+        "rmse_std": 0.43199155904651787,
+        "r2_mean": 0.4462503250704334,
+        "r2_std": 0.07628665029917246,
+        "folds": 25
+      },
+      "Unseen configurations": {
+        "rmse_mean": 5.059347246624223,
+        "rmse_std": 0.9525925789483298,
+        "r2_mean": 0.4333250967444314,
+        "r2_std": 0.20328816174382033,
+        "folds": 25
+      },
+      "Unseen airfoil size": {
+        "rmse_mean": 4.284294292026097,
+        "rmse_std": 2.8395769128530235,
+        "r2_mean": 0.3728597069822838,
+        "r2_std": 0.793375084675087,
+        "folds": 6
+      }
+    }
+  },
+  "rmse_by_chord_unseen_configurations": {
+    "NASA model (1989)": {
+      "2.5 cm": 9.032691139084307,
+      "5.1 cm": 6.328606786493992,
+      "10.2 cm": 3.5765701821975857,
+      "15.2 cm": 2.625565970092268,
+      "22.9 cm": 2.5914402121695077,
+      "30.5 cm": 1.5508914621189192
+    },
+    "Linear regression, physics features": {
+      "2.5 cm": 4.325209797224155,
+      "5.1 cm": 3.2715362378189434,
+      "10.2 cm": 3.3652636304997388,
+      "15.2 cm": 2.888291744808887,
+      "22.9 cm": 3.0161270147081014,
+      "30.5 cm": 2.3612917114665395
+    },
+    "Gradient boosting, + spectral position": {
+      "2.5 cm": 2.942592648825975,
+      "5.1 cm": 2.1734322508686525,
+      "10.2 cm": 2.289517124290937,
+      "15.2 cm": 2.0135150313423797,
+      "22.9 cm": 1.5833925834602776,
+      "30.5 cm": 1.1501110730416528
+    }
+  },
+  "rmse_by_regime_unseen_configurations": {
+    "NASA model (1989)": {
+      "attached, ≤ 5°": 3.890455415425233,
+      "separating, 5 to 12.5°": 3.820368034312849,
+      "stalled, > 12.5°": 8.71854239991404
+    },
+    "Linear regression, physics features": {
+      "attached, ≤ 5°": 2.5192628149752827,
+      "separating, 5 to 12.5°": 3.444402502210754,
+      "stalled, > 12.5°": 4.583959346645422
+    },
+    "Gradient boosting, + spectral position": {
+      "attached, ≤ 5°": 1.51488344027104,
+      "separating, 5 to 12.5°": 2.1706771891665784,
+      "stalled, > 12.5°": 3.2091616227737956
+    }
+  },
+  "spectra_by_regime": {
+    "attached, ≤ 5°": 52,
+    "separating, 5 to 12.5°": 36,
+    "stalled, > 12.5°": 18
+  },
+  "hero_spectra": {
+    "25th percentile": {
+      "chord": 0.2286,
+      "velocity": 71.3,
+      "angle": 2.0,
+      "rmse": 1.2329232380999184
+    },
+    "median": {
+      "chord": 0.1524,
+      "velocity": 39.6,
+      "angle": 2.7,
+      "rmse": 1.608105985849104
+    },
+    "75th percentile": {
+      "chord": 0.1016,
+      "velocity": 71.3,
+      "angle": 6.7,
+      "rmse": 2.3508476751554848
+    },
+    "worst": {
+      "chord": 0.0254,
+      "velocity": 71.3,
+      "angle": 22.2,
+      "rmse": 6.044990875595353
+    }
+  }
+}
